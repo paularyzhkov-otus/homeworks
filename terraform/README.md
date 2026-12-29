@@ -16,7 +16,7 @@
 * Установленный Terraform версии >= 1.3.0. ![(скриншот)](screenshots/env_prepare/01_install_terraform.png)
 * Аккаунт Yandex Cloud 
 * Установленный YC CLI ![(скриншот)](screenshots/env_prepare/02_install_yc_cli.png), ![(скриншот)](screenshots/env_prepare/03_check_yc_cli.png)
-* Произвена инициализация облака (команда: yc init), создан каталог (folder_id), облако (cloud_id), OAuth/IAM-токен ![(скриншот)](screenshots/env_prepare/04_init_yc.png)
+* Произведена инициализация облака (команда: yc init), создан каталог (folder_id), облако (cloud_id), OAuth/IAM-токен ![(скриншот)](screenshots/env_prepare/04_init_yc.png)
 * Сгенерированная пара SSH-ключей (~/.ssh/id_ed25519.pub).
 
 ### 2. Настройка переменных
