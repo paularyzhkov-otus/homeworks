@@ -21,11 +21,11 @@
 
 ### 2. Настройка переменных
 Создать файл terraform.tfvars в директории с конфигурацией и заполнить его своими данными:
-yc_token            = "<токен>" # Получаем командой yc iam create-token на локальной машине
-yc_cloud_id         = "<cloud_id>" # Узнаем командой yc config list на локальной машине
-yc_folder_id        = "<folder_id>" # Узнаем командой yc config list на локальной машине
-yc_zone             = "ru-central1-a"
-ssh_public_key_path = "~/.ssh/id_ed25519.pub"
+* yc_token            = "<токен>" # Получаем командой yc iam create-token на локальной машине
+* yc_cloud_id         = "<cloud_id>" # Узнаем командой yc config list на локальной машине
+* yc_folder_id        = "<folder_id>" # Узнаем командой yc config list на локальной машине
+* yc_zone             = "ru-central1-a"
+* ssh_public_key_path = "~/.ssh/id_ed25519.pub"
 
 
 ### 3. Запуск и проверка
