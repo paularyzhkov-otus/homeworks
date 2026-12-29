@@ -13,10 +13,10 @@
 ## Инструкция по воспроизведению
 
 ### 1. Предварительные требования
-* Установленный Terraform версии >= 1.3.0. [скриншот:](screenshots/env_prepare/01_install_terraform.png)
+* Установленный Terraform версии >= 1.3.0. [(скриншот)](screenshots/env_prepare/01_install_terraform.png)
 * Аккаунт Yandex Cloud 
-* Установленный YC CLI [скриншот:](screenshots/env_prepare/02_install_yc_cli.png) [Скриншот:](screenshots/env_prepare/03_check_yc_cli.png)
-* Произвена инициализация облака (команда: yc init), создан каталог (folder_id), облако (cloud_id), OAuth/IAM-токен (скриншот: ./screenshots/env_prepare/04_init_yc.png)
+* Установленный YC CLI [(скриншот)](screenshots/env_prepare/02_install_yc_cli.png), [(скриншот)](screenshots/env_prepare/03_check_yc_cli.png)
+* Произвена инициализация облака (команда: yc init), создан каталог (folder_id), облако (cloud_id), OAuth/IAM-токен [(скриншот)](screenshots/env_prepare/04_init_yc.png)
 * Сгенерированная пара SSH-ключей (~/.ssh/id_ed25519.pub).
 
 ### 2. Настройка переменных
@@ -32,22 +32,22 @@ ssh_public_key_path = "~/.ssh/id_ed25519.pub"
 1. Инициализировать рабочую директорию:
    команда:
    terraform init
-   Скриншот:./screenshots/terraform_exec/01_terraform_init.png
+   [(cкриншот)](screenshots/terraform_exec/01_terraform_init.png)
    
 2. Проверить план создаваемых ресурсов:
    команда:
    terraform plan
-   Скриншот:./screenshots/terraform_exec/02_terraform_plan.png
+   [(cкриншот)](screenshots/terraform_exec/02_terraform_plan.png)
 
 3. Применить конфигурацию:
    команда:
    terraform apply
-   Скриншот:./screenshots/terraform_exec/03_terraform_apply.png
+   [(cкриншот)](screenshots/terraform_exec/03_terraform_apply.png)
 
 4. После завершения работы Terraform выведет IP-адрес в секции Output. Проверить доступность ВМ по SSH:
    команда:
    ssh ubuntu@<external_ip_address_vm>
-   Скриншот:./screenshots/terraform_exec/04_ssh_connect.png
+   [(cкриншот)](screenshots/terraform_exec/04_ssh_connect.png)
 
 5. Для удаления созданной инфраструктуры выполнить:
    Команда
