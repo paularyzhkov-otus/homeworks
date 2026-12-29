@@ -30,26 +30,26 @@
 
 ### 3. Запуск и проверка
 1. Инициализировать рабочую директорию:
-   команда:
+   * команда:
    terraform init
    ![(cкриншот)](screenshots/terraform_exec/01_terraform_init.png)
    
 2. Проверить план создаваемых ресурсов:
-   команда:
+   * команда:
    terraform plan
    ![(cкриншот)](screenshots/terraform_exec/02_terraform_plan.png)
 
 3. Применить конфигурацию:
-   команда:
+   * команда:
    terraform apply
    ![(cкриншот)](screenshots/terraform_exec/03_terraform_apply.png)
 
 4. После завершения работы Terraform выведет IP-адрес в секции Output. Проверить доступность ВМ по SSH:
-   команда:
+   * команда:
    ssh ubuntu@<external_ip_address_vm>
    ![(cкриншот)](screenshots/terraform_exec/04_ssh_connect.png)
 
 5. Для удаления созданной инфраструктуры выполнить:
-   Команда
+   * команда:
    terraform destroy
    
